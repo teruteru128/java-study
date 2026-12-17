@@ -63,5 +63,5 @@ dependencies {
     implementation 'tools.jackson.jakarta.rs:jackson-jakarta-rs-json-provider:3.3.0'
 
     // https://mvnrepository.com/artifact/com.google.guava/guava
-    implementation 'com.google.guava:guava:33.7.2-jre'
+    implementation 'com.google.guava:guava:33.8.0-jre'
 }
